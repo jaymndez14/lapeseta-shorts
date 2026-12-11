@@ -4,11 +4,31 @@
   "video_largo": "https://youtu.be/M652f3lm7O8",
   "video_largo_titulo": "Chiperos: Cómo Roban Millones Usando Cuentas Como la Tuya",
   "ya_programados": [
-    {"short": "v15s1", "fecha": "2026-12-11 19:00", "yt": "qRZv4fmMv1U"},
-    {"short": "v15s2", "fecha": "2026-12-12 16:00", "yt": "kYbjbqgbHdA"},
-    {"short": "v15s3", "fecha": "2026-12-13 15:00", "yt": "xi9C-5qBCAQ"},
-    {"short": "v15s4", "fecha": "2026-12-14 19:00", "yt": "Lp_kyok0dKo"},
-    {"short": "v15s5", "fecha": "2026-12-15 19:00", "yt": "6op5k_NTk9c"}
+    {
+      "short": "v15s1",
+      "fecha": "2026-12-11 19:00",
+      "yt": "qRZv4fmMv1U"
+    },
+    {
+      "short": "v15s2",
+      "fecha": "2026-12-12 16:00",
+      "yt": "kYbjbqgbHdA"
+    },
+    {
+      "short": "v15s3",
+      "fecha": "2026-12-13 15:00",
+      "yt": "xi9C-5qBCAQ"
+    },
+    {
+      "short": "v15s4",
+      "fecha": "2026-12-14 19:00",
+      "yt": "Lp_kyok0dKo"
+    },
+    {
+      "short": "v15s5",
+      "fecha": "2026-12-15 19:00",
+      "yt": "6op5k_NTk9c"
+    }
   ],
   "pendientes": [
     {
@@ -39,5 +59,15 @@
     }
   ],
   "hechos": [],
-  "reportes": []
+  "reportes": [
+    {
+      "fecha": "2026-12-11",
+      "dia0": true,
+      "vistas_largo": 9,
+      "origen_largo": "sugeridos 88.9%, canal 11.1%",
+      "desde_shorts": 0,
+      "short_top": null,
+      "nota": "Largo publicado hoy 3:10 a.m.; primer Short (v15s1) sale hoy 7 PM. Nada que programar: v15s6 fecha_minima 16 dic."
+    }
+  ]
 }
