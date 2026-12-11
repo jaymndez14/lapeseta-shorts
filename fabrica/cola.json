@@ -1,0 +1,43 @@
+{
+  "inicio": "2026-12-11",
+  "evaluar": "2026-12-26",
+  "video_largo": "https://youtu.be/M652f3lm7O8",
+  "video_largo_titulo": "Chiperos: Cómo Roban Millones Usando Cuentas Como la Tuya",
+  "ya_programados": [
+    {"short": "v15s1", "fecha": "2026-12-11 19:00", "yt": "qRZv4fmMv1U"},
+    {"short": "v15s2", "fecha": "2026-12-12 16:00", "yt": "kYbjbqgbHdA"},
+    {"short": "v15s3", "fecha": "2026-12-13 15:00", "yt": "xi9C-5qBCAQ"},
+    {"short": "v15s4", "fecha": "2026-12-14 19:00", "yt": "Lp_kyok0dKo"},
+    {"short": "v15s5", "fecha": "2026-12-15 19:00", "yt": "6op5k_NTk9c"}
+  ],
+  "pendientes": [
+    {
+      "short": "v15s6",
+      "fecha_minima": "2026-12-16",
+      "video": "https://raw.githubusercontent.com/jaymndez14/lapeseta-shorts/main/v15s6.mp4",
+      "pc_video": "C:\\Users\\4Teen X\\Videos\\La Peseta\\Video 15\\La_Peseta15_Short6.mp4",
+      "pc_portada": "C:\\Users\\4Teen X\\Videos\\La Peseta\\Video 15\\La_Peseta15_Short6_portada.jpg",
+      "portada_repo": "fabrica/v15s6_portada.jpg",
+      "titulo_yt": "Tú pones $1,500 y el banco nunca pierde",
+      "desc_yt": "El estafador se fue con $1,500, el banco recuperó lo suyo y el que puso el dinero de su bolsillo fuiste tú, con tu nombre metido en un fraude. Y esa es la versión barata.\n\nVideo completo: https://youtu.be/M652f3lm7O8\n\nEstafa del cheque falso, prestar tu cuenta de banco, fraude bancario, estafas en Estados Unidos, finanzas personales en español.",
+      "tags_yt": "estafa cheque falso,prestar cuenta de banco,fraude bancario,estafas,La Peseta",
+      "caption_tiktok": "Tú pones $1,500 y el banco nunca pierde. El estafador se fue con su parte, el banco recuperó lo suyo y el que pagó fuiste tú. Estafa del cheque falso, prestar tu cuenta de banco, fraude bancario, estafas en Estados Unidos. El video completo está en el canal de YouTube La Peseta.",
+      "caption_fb": "Tú pones $1,500 y el banco nunca pierde. El estafador se fue con su parte, el banco recuperó lo suyo y el que pagó de su bolsillo fuiste tú, con tu nombre metido en un fraude. Estafa del cheque falso, prestar tu cuenta de banco, fraude bancario, estafas en Estados Unidos."
+    },
+    {
+      "short": "v15s7",
+      "fecha_minima": "2026-12-17",
+      "video": "https://raw.githubusercontent.com/jaymndez14/lapeseta-shorts/main/v15s7.mp4",
+      "pc_video": "C:\\Users\\4Teen X\\Videos\\La Peseta\\Video 15\\La_Peseta15_Short7.mp4",
+      "pc_portada": "C:\\Users\\4Teen X\\Videos\\La Peseta\\Video 15\\La_Peseta15_Short7_portada.jpg",
+      "portada_repo": "fabrica/v15s7_portada.jpg",
+      "titulo_yt": "$15,900 millones robados y la culpa cae en ti",
+      "desc_yt": "En una estafa el dinero viaja de la víctima al estafador, pero la culpa se queda con el del medio. Y ese negocio le sacó a la gente 15,900 millones de dólares en 2025 solo en Estados Unidos, según la Comisión Federal de Comercio.\n\nVideo completo: https://youtu.be/M652f3lm7O8\n\nEstafas en Estados Unidos, FTC, mula de dinero, prestar tu cuenta de banco, finanzas personales en español.",
+      "tags_yt": "estafas en Estados Unidos,FTC,mula de dinero,prestar cuenta de banco,La Peseta",
+      "caption_tiktok": "$15,900 millones robados en un año y la culpa cae en el del medio. Así funciona: el dinero va de la víctima al estafador y el que presta la cuenta se queda con el problema. Estafas en Estados Unidos, FTC, mula de dinero, prestar tu cuenta de banco. El video completo está en el canal de YouTube La Peseta.",
+      "caption_fb": "$15,900 millones robados en un año y la culpa cae en el del medio. El dinero va de la víctima al estafador y el que presta su cuenta se queda con el problema. Estafas en Estados Unidos, FTC, mula de dinero, prestar tu cuenta de banco."
+    }
+  ],
+  "hechos": [],
+  "reportes": []
+}
