@@ -68,6 +68,14 @@
       "desde_shorts": 0,
       "short_top": null,
       "nota": "Largo publicado hoy 3:10 a.m.; primer Short (v15s1) sale hoy 7 PM. Nada que programar: v15s6 fecha_minima 16 dic."
+    },
+    {
+      "fecha": "2026-12-12",
+      "vistas_largo": 23,
+      "origen_largo": "sugeridos 69.6%, exploración 26.1%, canal 4.3%",
+      "desde_shorts": 0,
+      "short_top": null,
+      "nota": "v15s1 lleva 1.0K vistas (42% se quedó a mirar) pero ninguna visita al largo desde Shorts. v15s2 sale hoy 4 PM. Nada que programar: v15s6 fecha_minima 16 dic. Chrome no conectó; estadísticas tomadas desde el navegador interno."
     }
   ]
 }
