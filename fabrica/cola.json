@@ -76,6 +76,14 @@
       "desde_shorts": 0,
       "short_top": null,
       "nota": "v15s1 lleva 1.0K vistas (42% se quedó a mirar) pero ninguna visita al largo desde Shorts. v15s2 sale hoy 4 PM. Nada que programar: v15s6 fecha_minima 16 dic. Chrome no conectó; estadísticas tomadas desde el navegador interno."
+    },
+    {
+      "fecha": "2026-12-13",
+      "vistas_largo": 25,
+      "origen_largo": "sugeridos 64%, exploración 32%, canal 4%",
+      "desde_shorts": 0,
+      "short_top": null,
+      "nota": "v15s1 va en 1.2K vistas (42.7% se quedó) y sigue sin llevar a nadie al largo; ninguna vista del largo viene de Shorts. CTR largo 2.6% con 528 impresiones. v15s3 sale hoy 3 PM. Nada que programar: v15s6 fecha_minima 16 dic. Chrome no conectó; datos del navegador interno."
     }
   ]
 }
