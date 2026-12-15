@@ -45,9 +45,11 @@
       "tags_yt": "estafa cheque falso,prestar cuenta de banco,fraude bancario,estafas en Estados Unidos,La Peseta",
       "caption_tiktok": "Te depositan $3,000 en tu cuenta y esa es la versión barata. Estafa del cheque falso, prestar tu cuenta de banco, fraude bancario, estafas en Estados Unidos. La versión peor está en el video completo, en YouTube: La Peseta Dice.",
       "caption_fb": "Te depositan $3,000 en tu cuenta y esa es la versión barata de la trampa. Estafa del cheque falso, prestar tu cuenta de banco, fraude bancario, estafas en Estados Unidos.",
-      "nota": "Nuevo formato: se corta antes de la respuesta y la tarjeta final manda al video largo (YT: flecha al video relacionado; TT: 'en YouTube La Peseta Dice'; FB: 'link en la descripción'). Usar el archivo de cada red.",
+      "nota": "YouTube YA programado con relacionado: NO volver a subir a YouTube. FALTAN TikTok y Facebook para 2026-12-16 19:00. Archivos: repo v15sN_tt.mp4 / v15sN_fb.mp4 y en la PC (pc_video_tt / pc_video_fb). El 15 dic no se pudo: el panel del navegador interno estaba oculto (no abre la ventana de elegir archivo) y TikTok bloquea bajar el video desde GitHub.",
       "yt": "QGKJEKnx9DM",
-      "yt_programado": "2026-12-16 19:00 (relacionado puesto)"
+      "yt_programado": "2026-12-16 19:00 (relacionado puesto)",
+      "video_tt": "https://raw.githubusercontent.com/jaymndez14/lapeseta-shorts/main/v15s8_tt.mp4",
+      "video_fb": "https://raw.githubusercontent.com/jaymndez14/lapeseta-shorts/main/v15s8_fb.mp4"
     },
     {
       "short": "v15s9",
@@ -63,9 +65,11 @@
       "tags_yt": "mula de dinero,prestar cuenta de banco,estafa cheque falso,fraude bancario,La Peseta",
       "caption_tiktok": "Prestar tu cuenta para un cheque te convierte en mula de dinero, y no es de cariño. Mula de dinero, prestar tu cuenta de banco, estafa del cheque falso, fraude bancario en Estados Unidos. La frase que te salva está en el video completo, en YouTube: La Peseta Dice.",
       "caption_fb": "Prestar tu cuenta para un cheque te convierte en mula de dinero, y no es de cariño. Mula de dinero, prestar tu cuenta de banco, estafa del cheque falso, fraude bancario en Estados Unidos.",
-      "nota": "Igual que v15s8.",
+      "nota": "YouTube YA programado con relacionado: NO volver a subir a YouTube. FALTAN TikTok y Facebook para 2026-12-17 19:00. Archivos: repo v15sN_tt.mp4 / v15sN_fb.mp4 y en la PC (pc_video_tt / pc_video_fb). El 15 dic no se pudo: el panel del navegador interno estaba oculto (no abre la ventana de elegir archivo) y TikTok bloquea bajar el video desde GitHub.",
       "yt": "YGKtrn20_TQ",
-      "yt_programado": "2026-12-17 19:00 (relacionado puesto)"
+      "yt_programado": "2026-12-17 19:00 (relacionado puesto)",
+      "video_tt": "https://raw.githubusercontent.com/jaymndez14/lapeseta-shorts/main/v15s9_tt.mp4",
+      "video_fb": "https://raw.githubusercontent.com/jaymndez14/lapeseta-shorts/main/v15s9_fb.mp4"
     }
   ],
   "hechos": [],
@@ -102,6 +106,12 @@
       "desde_shorts": 0,
       "short_top": null,
       "nota": "Largo: 30 vistas, 556 impresiones, CTR 2.7%, duración media 3:51. Ninguna vista viene de Shorts tras 4 Shorts publicados (v15s4 sale hoy 7 PM, v15s5 mañana 7 PM). Nada que programar: mañana ya tiene v15s5 y v15s6 tiene fecha_minima 16 dic (faltan TikTok y Facebook)."
+    },
+    {
+      "fecha": "2026-12-15",
+      "vistas_largo": null,
+      "desde_shorts": 0,
+      "nota": "Con el video relacionado puesto en todos, los Shorts 1 al 4 suman unas 2,000 vistas (s1 1,198; s2 566; s3 169; s4 88) y no llevaron a nadie al largo. Causa: regalaban el final. Se rehicieron como v15s8 y v15s9."
     }
   ],
   "descartados": [
