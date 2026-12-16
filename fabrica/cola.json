@@ -45,7 +45,7 @@
       "tags_yt": "estafa cheque falso,prestar cuenta de banco,fraude bancario,estafas en Estados Unidos,La Peseta",
       "caption_tiktok": "Te depositan $3,000 en tu cuenta y esa es la versión barata. Estafa del cheque falso, prestar tu cuenta de banco, fraude bancario, estafas en Estados Unidos. La versión peor está en el video completo, en YouTube: La Peseta Dice.",
       "caption_fb": "Te depositan $3,000 en tu cuenta y esa es la versión barata de la trampa. Estafa del cheque falso, prestar tu cuenta de banco, fraude bancario, estafas en Estados Unidos.",
-      "nota": "YouTube YA programado con relacionado: NO volver a subir a YouTube. FALTAN TikTok y Facebook para 2026-12-16 19:00. Archivos: repo v15sN_tt.mp4 / v15sN_fb.mp4 y en la PC (pc_video_tt / pc_video_fb). El 15 dic no se pudo: el panel del navegador interno estaba oculto (no abre la ventana de elegir archivo) y TikTok bloquea bajar el video desde GitHub. Segunda corrida del 15 dic (2:45 PM): tampoco; falta conectar la carpeta C:\\Users\\4Teen X\\Videos a la tarea para usar el Ayudante.",
+      "nota": "YouTube YA programado con relacionado: NO volver a subir a YouTube. FALTAN TikTok y Facebook para 2026-12-16 19:00. Archivos: repo v15sN_tt.mp4 / v15sN_fb.mp4 y en la PC (pc_video_tt / pc_video_fb). El 15 dic no se pudo: el panel del navegador interno estaba oculto (no abre la ventana de elegir archivo) y TikTok bloquea bajar el video desde GitHub. Segunda corrida del 15 dic (2:45 PM): tampoco; falta conectar la carpeta C:\\Users\\4Teen X\\Videos a la tarea para usar el Ayudante. 16 dic 2:45 PM: sigue faltando en TikTok y Facebook, carpeta de la PC sin conectar.",
       "yt": "QGKJEKnx9DM",
       "yt_programado": "2026-12-16 19:00 (relacionado puesto)",
       "video_tt": "https://raw.githubusercontent.com/jaymndez14/lapeseta-shorts/main/v15s8_tt.mp4",
@@ -65,7 +65,7 @@
       "tags_yt": "mula de dinero,prestar cuenta de banco,estafa cheque falso,fraude bancario,La Peseta",
       "caption_tiktok": "Prestar tu cuenta para un cheque te convierte en mula de dinero, y no es de cariño. Mula de dinero, prestar tu cuenta de banco, estafa del cheque falso, fraude bancario en Estados Unidos. La frase que te salva está en el video completo, en YouTube: La Peseta Dice.",
       "caption_fb": "Prestar tu cuenta para un cheque te convierte en mula de dinero, y no es de cariño. Mula de dinero, prestar tu cuenta de banco, estafa del cheque falso, fraude bancario en Estados Unidos.",
-      "nota": "YouTube YA programado con relacionado: NO volver a subir a YouTube. FALTAN TikTok y Facebook para 2026-12-17 19:00. Archivos: repo v15sN_tt.mp4 / v15sN_fb.mp4 y en la PC (pc_video_tt / pc_video_fb). El 15 dic no se pudo: el panel del navegador interno estaba oculto (no abre la ventana de elegir archivo) y TikTok bloquea bajar el video desde GitHub.",
+      "nota": "YouTube YA programado con relacionado: NO volver a subir a YouTube. FALTAN TikTok y Facebook para 2026-12-17 19:00. Archivos: repo v15sN_tt.mp4 / v15sN_fb.mp4 y en la PC (pc_video_tt / pc_video_fb). El 15 dic no se pudo: el panel del navegador interno estaba oculto (no abre la ventana de elegir archivo) y TikTok bloquea bajar el video desde GitHub. 16 dic 2:45 PM: sigue faltando en TikTok y Facebook, carpeta de la PC sin conectar.",
       "yt": "YGKtrn20_TQ",
       "yt_programado": "2026-12-17 19:00 (relacionado puesto)",
       "video_tt": "https://raw.githubusercontent.com/jaymndez14/lapeseta-shorts/main/v15s9_tt.mp4",
@@ -114,6 +114,14 @@
       "nota": "Con el video relacionado puesto en todos, los Shorts 1 al 4 suman unas 2,000 vistas (s1 1,198; s2 566; s3 169; s4 88) y no llevaron a nadie al largo. Causa: regalaban el final. Se rehicieron como v15s8 y v15s9. Corrida 2:45 PM: largo 32 vistas, 559 impresiones, CTR 2.9%, duración media 3:37; Shorts s1 1,201, s2 566, s3 171, s4 89. v15s8 SIN subir a TikTok ni Facebook: la carpeta de la PC no está conectada a la tarea (no se puede escribir subir.txt) y las dos páginas bloquean bajar el video desde GitHub. Cuentas verificadas: TikTok La Peseta y Facebook abiertas en el navegador interno.",
       "origen_largo": "sugeridos 50%, exploración 40.6%, búsqueda 6.2%, canal 3.1%",
       "short_top": null
+    },
+    {
+      "fecha": "2026-12-16",
+      "vistas_largo": 32,
+      "origen_largo": "sugeridos 50%, exploración 40.6%, búsqueda 6.2%, canal 3.1%",
+      "desde_shorts": 0,
+      "short_top": null,
+      "nota": "Corrida 2:45 PM: largo igual que ayer, 32 vistas, 564 impresiones, CTR 2.8%, duración media 3:37. Shorts s1 1,201, s2 566, s3 171, s4 94, s5 329; ninguna visita al largo. YouTube verificado: v15s8 programado hoy 16 dic y v15s9 el 17 dic 7:00 PM, los dos con relacionado. TikTok y Facebook: ni v15s8 ni v15s9 subidos (revisadas las dos listas); la tarea corre sin la carpeta C:\\Users\\4Teen X\\Videos conectada y no se puede escribir subir.txt. Chrome estaba en otra cuenta, sin acceso a La Peseta; datos del navegador interno. OJO: otra sesión programó Shorts de otros videos del 17 al 24 dic; el 17 dic YouTube tiene 2 (César discoteca y v15s9)."
     }
   ],
   "descartados": [
